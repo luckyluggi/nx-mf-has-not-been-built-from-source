@@ -1,7 +1,11 @@
 # Info
-This is a projejct to reproduce the problems i have with setting up module federation in nx.
+
+This is a project to reproduce the problems i have with setting up module federation in nx.
+I am sorry for adding that many apps and libs, but i think the problem does only occur when having multiple libs and appps that depend on each other.
+But i still think that this is not an overly complex or special project.
 
 ## Reproduction steps
+
 1. Init the nx Monotepo via `pnpx create-nx-workspace --pm pnpm --workspaces` with 
    1. Where would you like to create your workspace? -> `org`
    2. Which stack do you want to use? -> `None`
@@ -36,3 +40,8 @@ This is a projejct to reproduce the problems i have with setting up module feder
    1. Which bundler would you like to use to build the library? -> `vite`
    2. Which linter would you like to use? -> `eslint`
    3. Which unit test runner would you like to use? -> `none`
+9. Serve the shop again via `pnpx nx serve shop` after
+   1.  adding components and functions to the design-system, utils and auth libs
+   2.  using these componens in libs, host and remotes
+   3.  updating the dependencies in the respective package.json files
+   4. running `pnpm i` and `pnpx nx reset`

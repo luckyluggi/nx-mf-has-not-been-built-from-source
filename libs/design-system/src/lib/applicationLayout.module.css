@@ -1,0 +1,13 @@
+.applicationLayout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.applicationLayoutHeader {
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+.applicationLayoutMain {
+  flex: 1;
+}

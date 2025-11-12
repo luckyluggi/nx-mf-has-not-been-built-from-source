@@ -3,6 +3,12 @@
   "include": [],
   "references": [
     {
+      "path": "../utils"
+    },
+    {
+      "path": "../design-system"
+    },
+    {
       "path": "./tsconfig.lib.json"
     }
   ],

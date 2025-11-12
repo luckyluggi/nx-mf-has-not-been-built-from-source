@@ -1,19 +1,27 @@
-import { Link, Outlet } from 'react-router-dom';
+import { UserAvatar } from '@org/auth';
+import { Clock, MainNavigation, ApplicationLayout } from '@org/design-system';
+import { Outlet } from 'react-router-dom';
 
 export function Layout() {
+
+  const topbarLeft = <MainNavigation navigationItems={[{label: 'Home', href: '/'}, {label: 'Shop', href: '/shop'}, {label: 'Todo', href: '/todo'}]} />;
+  
+  const TopbarRight = () => {
+    return (
+      <>
+        <Clock />
+        <UserAvatar />
+      </>
+    );
+  }
+
   return (
-    <>
-      <header>
-        <ul>
-          <li><Link to="/">Home</Link></li>
-          <li><Link to="/shop">Shop</Link></li>
-          <li><Link to="/todo">Todo</Link></li>
-        </ul>
-      </header>
-      <main>
+    <ApplicationLayout
+      topbarLeft={topbarLeft}
+      topbarRight={<TopbarRight />}
+    >
         <Outlet />
-      </main>
-    </>
+    </ApplicationLayout>
   );
 }
 

@@ -1,0 +1,17 @@
+.mainNavigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mainNavigationList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mainNavigationItem {
+  margin: 0 10px;
+}
+.mainNavigationLink {
+  text-decoration: none;
+}

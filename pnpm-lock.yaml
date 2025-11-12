@@ -180,6 +180,9 @@ importers:
       '@org/auth':
         specifier: workspace:*
         version: link:../../../libs/auth
+      '@org/design-system':
+        specifier: workspace:*
+        version: link:../../../libs/design-system
     devDependencies:
       shop:
         specifier: workspace:*
@@ -188,13 +191,32 @@ importers:
         specifier: workspace:*
         version: link:../../remotes/todo
 
-  apps/remotes/shop: {}
+  apps/remotes/shop:
+    devDependencies:
+      '@org/design-system':
+        specifier: workspace:*
+        version: link:../../../libs/design-system
 
-  apps/remotes/todo: {}
+  apps/remotes/todo:
+    devDependencies:
+      '@org/design-system':
+        specifier: workspace:*
+        version: link:../../../libs/design-system
 
-  libs/auth: {}
+  libs/auth:
+    dependencies:
+      '@org/design-system':
+        specifier: workspace:*
+        version: link:../design-system
+      '@org/utils':
+        specifier: workspace:*
+        version: link:../utils
 
-  libs/design-system: {}
+  libs/design-system:
+    dependencies:
+      '@org/utils':
+        specifier: workspace:*
+        version: link:../utils
 
   libs/utils: {}
 

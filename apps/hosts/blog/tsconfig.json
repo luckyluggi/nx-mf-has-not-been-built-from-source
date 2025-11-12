@@ -3,13 +3,16 @@
   "include": [],
   "references": [
     {
+      "path": "../../../libs/design-system"
+    },
+    {
+      "path": "../../../libs/auth"
+    },
+    {
       "path": "../../remotes/todo"
     },
     {
       "path": "../../remotes/shop"
-    },
-    {
-      "path": "../../../libs/auth"
     },
     {
       "path": "./tsconfig.app.json"

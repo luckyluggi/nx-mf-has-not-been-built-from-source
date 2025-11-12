@@ -22,7 +22,8 @@
     }
   },
   "dependencies": {
-    "@org/auth": "workspace:*"
+    "@org/auth": "workspace:*",
+    "@org/design-system": "workspace:*"
   },
   "devDependencies": {
     "shop": "workspace:*",
