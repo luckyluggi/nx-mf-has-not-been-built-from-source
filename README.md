@@ -22,3 +22,6 @@ This is a projejct to reproduce the problems i have with setting up module feder
    1. Which stylesheet format would you like to use? -> `None`
    2. Which E2E test runner would you like to use? -> `None`
    3. Which bundler do you want to use to build the application? -> `rspack`
+5. Init auth lib via `pnpx nx g @nx/react:library libs/auth` with
+   1. What unit test runner should be used? -> `vite`
+   2. What unit test runner should be used? -> `none`
