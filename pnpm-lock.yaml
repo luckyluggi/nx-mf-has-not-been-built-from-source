@@ -172,7 +172,18 @@ importers:
         specifier: ^3.0.0
         version: 3.2.4(@types/node@20.19.9)(@vitest/ui@3.2.4)(jiti@2.4.2)(jsdom@22.1.0)(less@4.4.2)(sass-embedded@1.93.3)(sass@1.94.0)(terser@5.44.1)(yaml@2.8.1)
 
-  apps/hosts/blog: {}
+  apps/hosts/blog:
+    dependencies:
+      '@org/auth':
+        specifier: workspace:*
+        version: link:../../../libs/auth
+    devDependencies:
+      shop:
+        specifier: workspace:*
+        version: link:../../remotes/shop
+      todo:
+        specifier: workspace:*
+        version: link:../../remotes/todo
 
   apps/remotes/shop: {}
 

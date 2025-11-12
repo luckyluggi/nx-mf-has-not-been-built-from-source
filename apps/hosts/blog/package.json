@@ -20,5 +20,12 @@
         ]
       }
     }
+  },
+  "dependencies": {
+    "@org/auth": "workspace:*"
+  },
+  "devDependencies": {
+    "shop": "workspace:*",
+    "todo": "workspace:*"
   }
 }

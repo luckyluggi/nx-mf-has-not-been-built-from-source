@@ -3,6 +3,15 @@
   "include": [],
   "references": [
     {
+      "path": "../../remotes/todo"
+    },
+    {
+      "path": "../../remotes/shop"
+    },
+    {
+      "path": "../../../libs/auth"
+    },
+    {
       "path": "./tsconfig.app.json"
     },
     {

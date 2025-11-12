@@ -10,7 +10,8 @@
           "port": 4201
         },
         "dependsOn": [
-          "typecheck"
+          "typecheck",
+          "blog:serve"
         ]
       },
       "build": {

@@ -1,16 +1,24 @@
 import * as React from 'react';
-import NxWelcome from "./nx-welcome";
-import { Link, Route, Routes } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
+import BlogPage from './page';
+import Layout from './layout';
 
+const ShopRemote = React.lazy(
+  () => import("shop/Module"),
+);
+const TodoRemote = React.lazy(
+  () => import("todo/Module"),
+);
 
 export function App() {
   return (
     <React.Suspense fallback={null}>
-      <ul>
-        <li><Link to="/">Home</Link></li>
-      </ul>
       <Routes>
-        <Route path="/" element={<NxWelcome title="blog"/>} />
+        <Route path="/" element={<Layout />}>
+          <Route index element={<BlogPage />} />
+          <Route path="shop/*" element={<ShopRemote />} />
+          <Route path="todo/*" element={<TodoRemote />} />
+        </Route>
       </Routes>
     </React.Suspense>
   );
