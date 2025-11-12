@@ -45,10 +45,13 @@ But i still think that this is not an overly complex or special project.
    2.  using these componens in libs, host and remotes
    3.  updating the dependencies in the respective package.json files
    4. running `pnpm i` and `pnpx nx reset`
+10. run nx migrate (just to be shure)
+11. Serve the shop again via `pnpx nx serve shop` after
+    1.  adding all remotes the `remotes` array in `apps\hosts\blog\module-federation.config.ts`
 
 ## Problem
 
-Now i get errors like that one:
+Now after 9. i get errors like that one:
 ```
 src/app/app.tsx(7,16): error TS6305: Output file 'C:/dev/_try/org/apps/remotes/shop/dist/remote-entry.d.ts' has not been built from source file 'C:/dev/_try/org/apps/remotes/shop/src/remote-entry.ts'.
 src/app/app.tsx(10,16): error TS6305: Output file 'C:/dev/_try/org/apps/remotes/todo/dist/remote-entry.d.ts' has not been built from source file 'C:/dev/_try/org/apps/remotes/todo/src/remote-entry.ts'.
@@ -57,7 +60,7 @@ src/app/app.tsx(10,16): error TS6305: Output file 'C:/dev/_try/org/apps/remotes/
 Even if i run `pnpx nx reset` and then `pnpx nx run-many -t build` and all projects build successfully.
 When i then run `pnpx nx serve shop` i still get the "has not been built from source file" error.
 
-Now when i add both remotes to the `remotes` array in `apps\hosts\blog\module-federation.config.ts` i can run serve the shop.
+Now when i add both remotes to the `remotes` array (like i did in 11.) in `apps\hosts\blog\module-federation.config.ts` i can run serve the shop.
 But then i get this error in the browser:
 ```
 Uncaught runtime errors:
