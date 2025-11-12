@@ -1,0 +1,33 @@
+{
+  "name": "shop",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "shop",
+    "targets": {
+      "serve": {
+        "options": {
+          "port": 4201
+        },
+        "dependsOn": [
+          "typecheck"
+        ]
+      },
+      "build": {
+        "dependsOn": [
+          "^build",
+          "typecheck"
+        ]
+      }
+    }
+  },
+  "exports": {
+    "./Module": {
+      "@org/source": "./src/remote-entry.ts",
+      "types": "./src/remote-entry.ts",
+      "import": "./src/remote-entry.ts",
+      "default": "./src/remote-entry.ts"
+    }
+  },
+  "types": "./src/remote-entry.ts"
+}
