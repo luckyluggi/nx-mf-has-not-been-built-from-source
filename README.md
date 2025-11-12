@@ -9,3 +9,8 @@ This is a projejct to reproduce the problems i have with setting up module feder
    4. Which AI agents, if any, would you like to set up? -> `Cursor`, `Github Copilot for VsCode`
    5. Which CI provider would you like to use? -> `Do it Later`
    6. Would you like remote caching to make your build faster? -> `No`
+2. Add nx react package via `pnpm add @nx/react -D`
+3. Init the host application via `pnpx nx g @nx/react:host apps/hosts/blog` with
+   1. Which stylesheet format would you like to use? -> `Css`
+   2. Which E2E test runner would you like to use? -> `none`
+   3. Which bundler do you want to use to build the application? -> `rspack`
