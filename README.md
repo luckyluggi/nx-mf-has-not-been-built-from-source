@@ -32,3 +32,7 @@ This is a projejct to reproduce the problems i have with setting up module feder
    4. running `pnpm i` and `pnpx nx reset`
 7. Init design-system lib via `pnpx nx g @nx/react:library libs/design-system` with
    1. Which bundler would you like to use to build the library? -> `vite`
+8. Init utils lib via `pnpx nx g @nx/js:library libs/utils` with
+   1. Which bundler would you like to use to build the library? -> `vite`
+   2. Which linter would you like to use? -> `eslint`
+   3. Which unit test runner would you like to use? -> `none`
