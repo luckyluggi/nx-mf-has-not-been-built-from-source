@@ -191,6 +191,8 @@ importers:
 
   libs/auth: {}
 
+  libs/design-system: {}
+
 packages:
 
   '@asamuzakjp/css-color@3.2.0':

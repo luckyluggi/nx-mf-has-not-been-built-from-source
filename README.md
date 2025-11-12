@@ -25,3 +25,10 @@ This is a projejct to reproduce the problems i have with setting up module feder
 5. Init auth lib via `pnpx nx g @nx/react:library libs/auth` with
    1. What unit test runner should be used? -> `vite`
    2. What unit test runner should be used? -> `none`
+6. Serve the shop app via `pnpx nx serve shop` after
+   1. adding routes and layouts to blog, shop and todos
+   2. adding workspace deps in `apps\hosts\blog\package.json`
+   3. adding `dependsOn` `blog:serve` in `apps\remotes\shop\package.json` and `apps\remotes\todo\package.json`
+   4. running `pnpm i` and `pnpx nx reset`
+7. Init design-system lib via `pnpx nx g @nx/react:library libs/design-system` with
+   1. Which bundler would you like to use to build the library? -> `vite`
