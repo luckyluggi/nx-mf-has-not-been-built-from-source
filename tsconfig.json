@@ -8,6 +8,9 @@
     },
     {
       "path": "./apps/remotes/shop"
+    },
+    {
+      "path": "./apps/remotes/todo"
     }
   ]
 }
