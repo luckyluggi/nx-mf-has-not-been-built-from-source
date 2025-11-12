@@ -57,6 +57,26 @@ src/app/app.tsx(10,16): error TS6305: Output file 'C:/dev/_try/org/apps/remotes/
 Even if i run `pnpx nx reset` and then `pnpx nx run-many -t build` and all projects build successfully.
 When i then run `pnpx nx serve shop` i still get the "has not been built from source file" error.
 
+Now when i add both remotes to the `remotes` array in `apps\hosts\blog\module-federation.config.ts` i can run serve the shop.
+But then i get this error in the browser:
+```
+Uncaught runtime errors:
+×
+ERROR
+dispatcher.getOwner is not a function
+TypeError: dispatcher.getOwner is not a function
+    at getOwner (http://localhost:4200/main.js:11061:54)
+    at __webpack_modules__.../../../node_modules/.pnpm/react@19.2.0/node_modules/react/cjs/react.development.js.exports.createElement (http://localhost:4200/main.js:11950:9)
+    at BrowserRouter (http://localhost:4200/main.js:8512:58)
+    at l5 (http://localhost:4202/397.08e15caa8092baa2.js:1:51100)
+    at o_ (http://localhost:4202/397.08e15caa8092baa2.js:1:71494)
+    at oq (http://localhost:4202/397.08e15caa8092baa2.js:1:82524)
+    at iw (http://localhost:4202/397.08e15caa8092baa2.js:1:116157)
+    at http://localhost:4202/397.08e15caa8092baa2.js:1:116002
+    at ik (http://localhost:4202/397.08e15caa8092baa2.js:1:116010)
+    at ii (http://localhost:4202/397.08e15caa8092baa2.js:1:112166)
+```
+I think this might be a singleton issue, but since all package should be singleton by defauls in this nx/module-federation setup (right?) i dont know why that happens.
 
 ## System info
 - OS: Windows
